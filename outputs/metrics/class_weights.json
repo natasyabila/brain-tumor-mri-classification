@@ -1,0 +1,6 @@
+{
+  "glioma": 0.8835,
+  "meningioma": 0.9618,
+  "notumor": 1.3776,
+  "pituitary": 0.907
+}

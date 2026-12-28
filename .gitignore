@@ -1,0 +1,27 @@
+# Environment
+.venv/
+.pdm-python
+.pdm-build/
+
+# Cache
+__pycache__/
+*.py[codz]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data dan arsip
+data/raw/
+*.zip
+
+# Model besar (dibahas lagi saat deployment)
+models/*.pth
+
+# Output sementara
+outputs/gradcam/
+outputs/predictions/
+
+# OS
+Thumbs.db
+.DS_Store
