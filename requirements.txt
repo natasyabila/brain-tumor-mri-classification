@@ -6,3 +6,4 @@ pandas
 pillow
 altair
 matplotlib
+scikit-learn
